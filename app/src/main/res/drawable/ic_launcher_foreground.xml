@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A TV with a tick: "the TV is set up". -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFFF" android:pathData="M32,38h44a4,4 0,0 1,4 4v26a4,4 0,0 1,-4 4H32a4,4 0,0 1,-4 -4V42a4,4 0,0 1,4 -4zM33,43v24h42V43z"/>
+    <path android:fillColor="#FFFFFF" android:pathData="M44,75h20v4H44z"/>
+    <path android:fillColor="#FBBF24" android:pathData="M51.5,62.5l-6,-6l3,-3l3,3l8,-8l3,3z"/>
+</vector>
